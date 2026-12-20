@@ -1,0 +1,9 @@
+[package]
+name = "phantom-core"
+version = "0.1.0"
+edition = "2021"
+description = "Core Rust selettivo per bareiron-win: chunk fantasma, delta persistenti, varnum senza allocazioni"
+license = "GPL-3.0-only"
+
+[lib]
+crate-type = ["rlib", "staticlib", "cdylib"]
